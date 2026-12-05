@@ -61,7 +61,7 @@ public sealed unsafe class Mod : IMod
         _logger = (ILogger)loader.GetLogger();
         try
         {
-            if (loader.GetController<IReloadedHooks>() is not { } controller ||
+            if (loader.GetController<Reloaded.Hooks.ReloadedII.Interfaces.IReloadedHooks>() is not { } controller ||
                 !controller.TryGetTarget(out var hooks))
             {
                 Log("reloaded.sharedlib.hooks is not available; mod disabled.");
