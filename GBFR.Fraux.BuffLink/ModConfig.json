@@ -1,0 +1,28 @@
+{
+  "ModId": "gbfr.fraux.bufflink",
+  "ModName": "芙勞 正逆位強化連動（+強化觸發時給予相反的普通強化）",
+  "ModAuthor": "雁南 & Claude",
+  "ModVersion": "1.0.0",
+  "ModDescription": "芙勞「覺醒：正逆位強化」◆◆◆：獲得正位強化+ 時同時獲得逆位強化；獲得逆位強化+ 時同時獲得正位強化。普通強化的效果量與持續時間讀取遊戲內 ◆◆ 的數值（可由「專精優化」模組調整）。對應遊戲 2.1.1，使用特徵碼定位，找不到時自動停用。建議僅於單人模式使用。",
+  "ModDll": "GBFR.Fraux.BuffLink.dll",
+  "ModIcon": "",
+  "ModR2RManagedDll32": "",
+  "ModR2RManagedDll64": "",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "Tags": [],
+  "CanUnload": false,
+  "HasExports": false,
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "gbfr.fraux.bufflink.ReleaseMetadata.json",
+  "PluginData": {},
+  "IsUniversalMod": false,
+  "ModDependencies": [
+    "reloaded.sharedlib.hooks"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "granblue_fantasy_relink.exe"
+  ],
+  "ProjectUrl": ""
+}
